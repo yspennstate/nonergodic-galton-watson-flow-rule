@@ -1,5 +1,7 @@
 # A nonergodic flow rule with Galton–Watson stationary measure
 
+Zenodo: [doi:10.5281/zenodo.24069932](https://doi.org/10.5281/zenodo.24069932) (all versions).
+
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
 
 A flow rule assigns to every infinite rooted tree T a unit flow Θ_T from the root to infinity, consistently with
